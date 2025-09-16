@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irene Wallace Clothing | Ghanaian Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#8B4513',
+                        secondary: '#D4AF37',
+                        accent: '#8B008B',
+                        neutral: '#F5F5DC',
+                        dark: '#1A1A1A'
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Poppins', 'sans-serif']
+                    },
+                    keyframes: {
+                        scissors: {
+                            '0%, 100%': { transform: 'rotate(-20deg)' },
+                            '50%': { transform: 'rotate(20deg)' }
+                        }
+                    },
+                    animation: {
+                        scissors: 'scissors 1s infinite ease-in-out',
+                        fadeInUp: 'fadeInUp 1s ease forwards'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%238B4513"/><path d="M0 0L100 100" stroke="%23D4AF37" stroke-width="2"/><path d="M100 0L0 100" stroke="%23D4AF37" stroke-width="2"/></svg>');
+            background-size: cover;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 1s forwards;
+        }
+        
+        .animate-fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .pattern-bg {
+            background-color: #f5f5dc;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%238B4513' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .values-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .values-card:hover {
+            transform: translateY(-5px);
+        }
+         .animate-scissors {
+            animation: scissors 1s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-body text-dark bg-neutral">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary font-heading">Irene Wallace</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-secondary transition-colors">About</a>
+                <a href="#ceo" class="hover:text-secondary transition-colors">Our CEO</a>
+                <a href="#mission" class="hover:text-secondary transition-colors">Mission</a>
+                <a href="#values" class="hover:text-secondary transition-colors">Values</a>
+                <a href="#gallery" class="hover:text-secondary transition-colors">Gallery</a> <!-- Added Gallery link -->
+                <a href="#contact" class="hover:text-secondary transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-primary">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern pt-24 pb-20 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold font-heading mb-6 fade-in">Irene Wallace Clothing</h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-8 fade-in flex items-center justify-center gap-2">
+                Look Good
+                <span class="text-secondary mx-1 flex items-center">
+                <i class="fas fa-circle text-sm"></i>
+                </span>
+                Feel Good
+            </p>
+            <button onclick="window.location.href='#gallery';" class="bg-secondary text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition-all transform hover:scale-105 fade-in">
+                Explore Our Collection
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 pattern-bg fade-in-up">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">About Irene Wallace Clothing</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <p class="mb-4 text-lg">At Irene Wallace Clothing, we believe that fashion should do more than clothe the body, it should empower the individual. Our satisfaction lies in creating garments that make people look confident and feel truly good about themselves.</p>
+                    <p class="mb-4 text-lg">Every piece we design tells a story, one of elegance, identity, and purpose. Founded with a passion to transform the Ghanaian fashion landscape and beyond.</p>
+                    <p class="text-lg">Irene Wallace Clothing seamlessly fuses richly textured, boldly colored local fabrics with contemporary design to produce timeless collections.</p>
+                </div>
+                <div class="fade-in">
+                    <div class="bg-primary h-80 rounded-lg shadow-lg flex items-center justify-center">
+                        <img src="About.jpg" alt="Irene Wallace" class="object-cover h-full w-full rounded-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CEO Section -->
+    <section id="ceo" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">About Our CEO</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in order-2 md:order-1">
+                    <div class="bg-primary h-100 rounded-lg shadow-lg flex items-center justify-center">
+                        <img src="CEO.jpg" alt="Irene Wallace" class="object-cover h-full w-full rounded-lg">
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 fade-in">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-cut animate-scissors text-4xl text-secondary">
+                            <h3 class="text-2xl font-heading font-bold mb-4">Irene Wallace</h3>
+                        </i>
+                    </div>
+                    <p class="mb-4 text-lg">Irene Wallace is a Ghanaian fashion designer with over 15 years of experience in the clothing industry. With a background in Marketing (University of Gold Coast) and professional training in Fashion Design (Accra Technical University), Irene brings both strategic insight and artistic flair to her brand.</p>
+                    <p class="mb-4 text-lg">Renowned for her instinctive use of color and bold combinations of exotic materials, Irene masterfully blends African tradition with modern sophistication.</p>
+                    <p class="mb-4 text-lg">As the Principal Designer and Creative Director of Irene Wallace Clothing, she leads the fashion design process with vision, purpose, and a commitment to excellence.</p>
+                    <div class="mt-6">
+                        <h4 class="text-xl font-heading font-semibold mb-2">Awards & Recognition</h4>
+                        <ul class="list-disc list-inside">
+                            <li>Fellow of African women's leadership academy Award</li>
+                            <li>Outstanding Entrepreneurship Honor</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="mission" class="py-16 pattern-bg">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white p-8 rounded-lg shadow-lg fade-in">
+                    <div class="text-secondary text-5xl mb-4">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-2xl font-heading font-bold mb-4 text-primary">Our Mission</h3>
+                    <p class="text-lg">To sustainably create fashionable, elegant, and distinctive clothing that inspires confidence and empowers every client.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg fade-in">
+                    <div class="text-secondary text-5xl mb-4">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="text-2xl font-heading font-bold mb-4 text-primary">Our Vision</h3>
+                    <p class="text-lg">To make high quality, affordable fashion accessible to as many people as possible, both locally and globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section id="values" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">Our Core Values</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Integrity, Honesty & Respect</h3>
+                    <p>The foundation of all we do, ensuring trust in every interaction.</p>
+                </div>
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Innovation</h3>
+                    <p>Embracing change and forward-thinking design to stay ahead.</p>
+                </div>
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Continuous Improvement</h3>
+                    <p>Always elevating our services to exceed expectations.</p>
+                </div>
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Total Quality Management</h3>
+                    <p>Focused on customer satisfaction through excellence.</p>
+                </div>
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Elegance & Fashion</h3>
+                    <p>Rooted in our creative process and final products.</p>
+                </div>
+                <div class="values-card bg-neutral p-6 rounded-lg shadow-md fade-in">
+                    <h3 class="text-xl font-heading font-semibold mb-3 text-primary">Commitment</h3>
+                    <p>To craft, to community, and to culture in all we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 pattern-bg">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">Gallery</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery1.jpg" alt="Work 1" class="w-full h-90 object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery2.jpg" alt="Work 2" class="w-full h-90 object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery3.jpg" alt="Work 3" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery4.jpg" alt="Work 4" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery5.jpg" alt="Work 5" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery6.jpg" alt="Work 6" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery7.jpg" alt="Work 7" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery8.jpg" alt="Work 8" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery9.jpg" alt="Work 9" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery10.jpg" alt="Work 10" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery11.jpg" alt="Work 11" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery12.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery13.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery14.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery15.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery16.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery17.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+            <div class="fade-in rounded-lg overflow-hidden shadow-lg bg-white">
+                <img src="Gallery18.jpg" alt="Work 12" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Team Section -->
+    <section class="py-16 pattern-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">Our Team</h2>
+            <div class="max-w-3xl mx-auto text-center fade-in">
+                <p class="text-lg mb-6">Behind every piece at Irene Wallace Clothing is a dedicated team of highly skilled dressmakers and tailors. Each garment is custom-crafted using some of the world's finest fabrics, ensuring exceptional quality, detail, and a fit that celebrates every client's individuality.</p>
+                <div class="bg-primary text-white p-8 rounded-lg">
+                    <p class="text-xl italic">"We take pride in our craftsmanship, ensuring that every piece that leaves our studio represents the excellence and cultural richness that defines our brand."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-center text-primary mb-12">Contact Us</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <form class="space-y-6" id="contactForm">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">Full Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email Address</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">Message</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-colors">Send Message</button>
+                    </form>
+                </div>
+                <div class="fade-in">
+                    <div class="bg-neutral p-8 rounded-lg h-full">
+                        <h3 class="text-2xl font-heading font-semibold mb-6 text-primary">Get In Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="text-secondary mr-4 mt-1">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <p>Barima Adotey St, Spintex Road - Accra, Ghana</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-secondary mr-4 mt-1">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <p>+233 (0) 54 028 8223</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-secondary mr-4 mt-1">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <p>IreneWallace@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="text-xl font-heading font-semibold mb-4 text-primary">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="text-primary text-2xl hover:text-secondary transition-colors">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="https://www.instagram.com/irenewallaceclothing/?utm_source=qr&r=nametag" class="text-primary text-2xl hover:text-secondary transition-colors">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="text-primary text-2xl hover:text-secondary transition-colors">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://wa.me/233540288223" class="text-primary text-2xl hover:text-secondary transition-colors">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-heading font-bold mb-4">Irene Wallace Clothing</h3>
+                    <p>Fusing Ghanaian tradition with contemporary fashion to create timeless, elegant clothing that empowers the individual.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="hover:text-secondary transition-colors">About Us</a></li>
+                        <li><a href="#ceo" class="hover:text-secondary transition-colors">Our CEO</a></li>
+                        <li><a href="#mission" class="hover:text-secondary transition-colors">Mission & Vision</a></li>
+                        <li><a href="#gallery" class="hover:text-secondary transition-colors">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-secondary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-semibold mb-4">Newsletter</h4>
+                    <p class="mb-4">Subscribe to our newsletter for updates on new collections and exclusive offers.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-lg text-dark focus:outline-none w-full">
+                        <button class="bg-secondary px-4 py-2 rounded-r-lg font-semibold">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white border-opacity-20 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Irene Wallace Clothing. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in elements on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOptions = {
+                threshold: 0.3,
+                rootMargin: "0px 0px -50px 0px"
+            };
+            
+            const fadeInObserver = new IntersectionObserver(function(entries, observer) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, fadeInOptions);
+            
+            fadeElements.forEach(element => {
+                fadeInObserver.observe(element);
+            });
+            
+            // Mobile menu toggle
+            const menuButton = document.querySelector('button.md\\:hidden');
+            const menu = document.querySelector('.hidden.md\\:flex');
+            
+            menuButton.addEventListener('click', function() {
+                menu.classList.toggle('hidden');
+                menu.classList.toggle('flex');
+                menu.classList.toggle('flex-col');
+                menu.classList.toggle('absolute');
+                menu.classList.toggle('top-full');
+                menu.classList.toggle('left-0');
+                menu.classList.toggle('w-full');
+                menu.classList.toggle('bg-white');
+                menu.classList.toggle('p-4');
+                menu.classList.toggle('shadow-md');
+                menu.classList.toggle('space-y-4');
+                menu.classList.toggle('space-x-0');
+            });
+        });
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+
+        const subject = encodeURIComponent('New message from website');
+        const body = encodeURIComponent(
+            `Name: ${name}\nEmail: ${email}\nMessage:\n${message}`
+        );
+
+        window.location.href = `mailto:IreneWallace@gmail.com?subject=${subject}&body=${body}`;
+    });
+    </script>
+    <a href="https://wa.me/233540288223" target="_blank" 
+   class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg p-4 flex items-center justify-center"
+   aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+</body>
